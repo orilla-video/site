@@ -1,6 +1,6 @@
 # Orilla website
 
-This Astro site introduces [Orilla Core](https://github.com/orilla-video/orilla) and links to the [developer guides](https://github.com/orilla-video/docs) and dashboard. It builds from this repository alone. To run the video platform, follow the Core installation instructions.
+This Astro site introduces [Orilla Core](https://github.com/orilla-video/orilla) and links to the [developer guides](https://github.com/orilla-video/docs) and installation instructions. It builds from this repository alone. To run the video platform, follow the Core installation instructions.
 
 ## Run locally
 
@@ -15,7 +15,7 @@ Open [the local site](http://127.0.0.1:5180). Edit `src/pages/index.astro` and `
 
 ## Set public links
 
-Copy [.env.example](.env.example) to `.env` for local overrides. Use full public origins without paths or trailing slashes. Set `PUBLIC_SITE_URL` to this site, `PUBLIC_DOCS_URL` to the guides and `PUBLIC_APP_URL` to the dashboard. For a default local Compose installation, set the dashboard origin to `http://127.0.0.1:18080`.
+Copy [.env.example](.env.example) to `.env` for local overrides. Use full public origins without paths or trailing slashes. Set `PUBLIC_SITE_URL` to this site and `PUBLIC_DOCS_URL` to the guides. Keep installation links pointed at the deployment guide. Visitors get their workspace URL from their own administrator.
 
 These values are public and used at build time. Never place credentials in them. Rebuild after changing a URL.
 
@@ -28,8 +28,7 @@ Publish `dist/` at the domain root or build the Nginx image. In Coolify, use the
 ```sh
 docker build --target public-site -t orilla-site \
   --build-arg PUBLIC_SITE_URL=https://www.example.com \
-  --build-arg PUBLIC_DOCS_URL=https://docs.example.com \
-  --build-arg PUBLIC_APP_URL=https://video.example.com .
+  --build-arg PUBLIC_DOCS_URL=https://docs.example.com .
 docker run --rm -p 127.0.0.1:8080:80 orilla-site
 ```
 
