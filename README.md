@@ -19,6 +19,12 @@ Copy [.env.example](.env.example) to `.env` for local overrides. Use full public
 
 These values are public and used at build time. Never place credentials in them. Rebuild after changing a URL.
 
+## Search and sharing
+
+The site builds `/robots.txt`, `/sitemap.xml`, `/llms.txt` and the canonical and social metadata from the two public origins. Use HTTPS origins for production. The home page is the only indexable page. The Nginx container redirects `/index.html` to `/` and serves the error page with HTTP 404 for missing URLs. Configure the same behavior on other hosts.
+
+Run `pnpm build` followed by `pnpm test` to verify the generated links, social card, structured data and visible answers. Keep the FAQ and its source links in `src/site.ts` so search metadata stays in sync with the page.
+
 ## Deploy
 
 Changes on `main` deploy independently to [orilla-site.orbicloud.app](https://orilla-site.orbicloud.app/) through a signed GitHub push webhook to Coolify. Forks need their own deployment configuration.

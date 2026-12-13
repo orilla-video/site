@@ -770,6 +770,11 @@
     font-size: 14px;
     max-width: 65ch;
   }
+  .faq-list a {
+    color: var(--teal);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
   .closing {
     background: var(--lime);
   }
