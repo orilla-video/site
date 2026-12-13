@@ -21,6 +21,8 @@ These values are public and used at build time. Never place credentials in them.
 
 ## Deploy
 
+Changes on `main` deploy independently to [orilla-site.orbicloud.app](https://orilla-site.orbicloud.app/) through a signed GitHub push webhook to Coolify. Forks need their own deployment configuration.
+
 Publish `dist/` at the domain root or build the Nginx image. In Coolify, use the Dockerfile build pack, repository root as the build context, `/Dockerfile`, and container port 80. Supply the public URLs as **build arguments**. The container build ignores local environment files.
 
 ```sh
