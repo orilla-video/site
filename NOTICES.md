@@ -4,7 +4,7 @@ Original site code and content are licensed under [AGPL-3.0-only](LICENSE). The 
 
 Manrope Variable comes from @fontsource-variable/manrope. The [SIL Open Font License and copyright notice](public/fonts/Manrope-LICENSE.txt) are included with the static files.
 
-See the [media provenance](public/media/SOURCES.md) for the CC0 flower clip and poster.
+See the [media provenance](public/media/SOURCES.md) for the Orilla Core demo, NASA footage credits and the CC0 flower clip.
 
 The [third-party notices](public/third-party-notices.txt) include the license texts for Astro and Shiki. They ship in the static output. Compare those notices and the font license with the installed packages whenever updating dependencies. Use `pnpm licenses list` and `pnpm-lock.yaml` to review the dependency graph.
 
